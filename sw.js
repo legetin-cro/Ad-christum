@@ -1,5 +1,5 @@
 'use strict';
-const PREFIX='ad-christum:'+self.registration.scope+':', CACHE=PREFIX+'1.1.0';
+const PREFIX='ad-christum:'+self.registration.scope+':', CACHE=PREFIX+'1.2.0';
 const CORE=['./','./index.html','./style.css','./app.js','./kateheze.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

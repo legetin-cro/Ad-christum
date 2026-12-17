@@ -1,5 +1,5 @@
 'use strict';
-const KEY='ad-christum-v1', VERSION='1.1.0';
+const KEY='ad-christum-v1', VERSION='1.2.0';
 const $=s=>document.querySelector(s), E=(tag,text,cls)=>{let e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
 const list=(window.KATEHEZE||[]).slice().sort((a,b)=>a.id.localeCompare(b.id));
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Zagreb',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
