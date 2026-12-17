@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Lux Animae – Ad Christum",
+  "short_name": "Ad Christum",
+  "lang": "hr-HR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eeeae1",
+  "theme_color": "#213b32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
