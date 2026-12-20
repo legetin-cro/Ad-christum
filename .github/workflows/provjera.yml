@@ -1,0 +1,10 @@
+name: Provjera javnog izdanja
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  provjera:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B tools/provjeri_objavu.py .
